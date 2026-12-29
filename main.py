@@ -1,4 +1,6 @@
-"""Sandbox entrypoint for predicted-stocks-week-01 (program/v1, Python 3.13, stdlib only).
+"""Vinonimous Stocks sandbox entrypoint: leveraged-ETF momentum desk (predicted-stocks-week-01).
+
+Sandbox entrypoint for predicted-stocks-week-01 (program/v1, Python 3.13, stdlib only).
 
 Copies PREDICTED.json from the repository root (/bot) to /output/PREDICTED.json.
 Live trading runs on the entrant's own infrastructure via python/main.py;
