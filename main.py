@@ -14,6 +14,9 @@ from pathlib import Path
 import shutil
 import sys
 
+ENTRY_NAME = "Vinonimous Stocks: leveraged-ETF momentum desk"
+RACE_TAG_PREFIX = "mf1"
+
 
 def main() -> int:
     bot_dir = Path(os.environ.get("MAKEFUN_BOT_DIR", "/bot"))
@@ -26,6 +29,7 @@ def main() -> int:
     except OSError as exc:
         print(f"PREDICTED.json could not be copied from {bot_dir}: {exc}", file=sys.stderr)
         return 1
+    print(f"{ENTRY_NAME} bind receipt copied to {dst}")
     return 0
 
 
